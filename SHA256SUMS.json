@@ -1,0 +1,20 @@
+{
+  "LICENSE.txt": "52b223c318576d65c32f70cb745f31352730e9f4c2c2c2570a66ce700f4f5a64",
+  "SKILL.md": "a006b1664f054a03f60b5019a29d9e66b96aa2d28853a813fe762e654bc636a3",
+  "agents/analyzer.md": "dcb95259822870afcabbd65b9a5c5600a621e61fbf2312d10172d4f8208cd311",
+  "agents/comparator.md": "c662938fa17266d8acf2d331143e1ac64512ef92573ff1a1005871ed4bf656f8",
+  "agents/grader.md": "6ec1c6950fcafa3e00d5e845b2498c5ea3e8f7f012bd9c6abad25425f3ee619c",
+  "assets/eval_review.html": "0bf3da049dd8b4725ce818b134799bf51da84641228cf1c336abd1b96a4a25c6",
+  "eval-viewer/generate_review.py": "d3295fd1f0301cb2be332e9e1d9f6062f35f22f81628e59c0033cd2da336a326",
+  "eval-viewer/viewer.html": "528ce6b6c57ed908424b0fa8b21b5581894bed410a40192ffb17b8563e11556c",
+  "references/schemas.md": "5e27ad4c8d8875ba9c634ef4ee898deda1b9d0033cf95ebb6945d96277ccd4f5",
+  "scripts/aggregate_benchmark.py": "8144dd8ea33c4021a6c4bafb3e3fa40fcf44fe973b5ca22834a5745592ed1112",
+  "scripts/generate_report.py": "cbe8681ef19e7dc47dfcda1dc9a376a7fc2d49730f0348a112e778c6e0137f3b",
+  "scripts/improve_description.py": "bdbf3646fd355f117e11290830e4d5060bb26fe285dc06ad30c86e38cd3e388d",
+  "scripts/package_skill.py": "715e038740004ef6abf2a3d7c78b2bcef48a568955a5da3ec61ae96bc9d5146e",
+  "scripts/quick_validate.py": "ebf002953a03eb231efa3ae7fe985c3ef1d6576bcddda04cb90d67a47323f225",
+  "scripts/run_eval.py": "3f417e95f48b10c76a949d06f0ce1f6d1f212444b7fbd55b37f5f76a80b595ab",
+  "scripts/run_loop.py": "f8d64b6359aaa471741e3b63d26c50f319a204aaef5ddafe55d913f481db14b3",
+  "scripts/utils.py": "3d20431f29f4714f4ee6b0f25016da2a529d3d5b5bba880a4058a2b6e30e0941",
+  "scripts/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
